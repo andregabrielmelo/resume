@@ -19,9 +19,11 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{accsupp}
 \input{glyphtounicode}
 
 % Custom font
+\usepackage[T1]{fontenc}
 \usepackage[default]{lato}
 
 \pagestyle{fancy}
@@ -47,6 +49,7 @@
 \titleformat{\section}{
   \vspace{-6pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
+\titlespacing*{\section}{0pt}{2.6ex plus 0.5ex minus 0.2ex}{1.7ex}
 
 % Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
@@ -77,8 +80,14 @@
 %-----------SKILLS-----------%
 \input{src/en/skills}
 
-%-----------COURSES AND AWARDS-----------%
+%-----------CERTIFICATIONS AND TRAINING-----------%
 \input{src/en/courses}
+
+%-----------ACADEMIC COMPETITIONS-----------%
+\input{src/en/competitions}
+
+%-----------LANGUAGES-----------%
+\input{src/en/languages}
 
 %-------------------------------------------%
 \end{document}
