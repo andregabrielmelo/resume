@@ -7,7 +7,6 @@
 
 \documentclass[letterpaper,11pt]{article}
 
-\usepackage{fontawesome5}
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -19,12 +18,20 @@
 \usepackage{fancyhdr}
 \usepackage[brazilian]{babel}
 \usepackage{tabularx}
-\usepackage{accsupp}
 \input{glyphtounicode}
+% Extract Lato's ff/fi/fl/ffi/ffl ligatures as plain letters, so ATS keyword search matches words like "workflow"
+\pdfglyphtounicode{uniFB00}{0066 0066}
+\pdfglyphtounicode{uniFB01}{0066 0069}
+\pdfglyphtounicode{uniFB02}{0066 006C}
+\pdfglyphtounicode{uniFB03}{0066 0066 0069}
+\pdfglyphtounicode{uniFB04}{0066 0066 006C}
 
 % Custom font
 \usepackage[T1]{fontenc}
 \usepackage[default]{lato}
+
+% PDF metadata shown by some ATS and PDF viewers
+\hypersetup{pdftitle={André Melo, Currículo}, pdfauthor={André Melo}}
 
 \pagestyle{fancy}
 \fancyhf{} % clear all header and footer fields
