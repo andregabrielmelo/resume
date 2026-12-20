@@ -10,3 +10,9 @@ LaTeX source for my resume in two languages. Both share `custom-commands.tex`.
 Build locally with `pdflatex resume-en.tex` and `pdflatex resume-pt.tex`. In Overleaf, pick the main document under Menu > Main document.
 
 Lines marked `% TODO` still need a number or date confirmed.
+
+## Known issue: contact-line icons and ATS parsers
+
+The phone, email, website, LinkedIn and GitHub icons in the heading come from `fontawesome5`. `\seticon` in `custom-commands.tex` wraps each one in an empty `ActualText`, so most PDF text extractors skip it. Some applicant tracking systems (ATS) ignore `ActualText`, though. They may read the icons as stray symbols, or misparse the contact line, so the phone number or email lands in the wrong field.
+
+If an ATS shows a garbled contact line, swap the icons for plain-text separators such as `\enspace|\enspace` in `src/en/heading.tex` and `src/pt/heading.tex`. Then drop `\seticon` and the `fontawesome5` and `accsupp` packages.
