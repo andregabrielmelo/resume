@@ -2,18 +2,30 @@
 \section{Projects}
 \resumeSubHeadingListStart
 
-    % TODO: add the template's GitHub link
     \resumeProjectHeading
-    {\textbf{Full-stack .NET + Angular template} (open source) $|$ \emph{.NET 10, Angular, PostgreSQL, Redis, .NET Aspire, GitHub Actions}}{}
+    {\textbf{\href{https://cartly.andremelo.me}{\underline{Cartly}}} (live, \href{https://github.com/andregabrielmelo/cartly}{\underline{code}}) $|$ \emph{.NET 10, FastEndpoints, EF Core, PostgreSQL, Angular, Tailwind CSS, .NET Aspire, Docker}}{}
     \resumeItemListStart
-        \resumeItem{Production-ready starter built on Clean Architecture and CQRS, with ASP.NET Core Identity authentication, role-based permissions, Redis caching, automated tests and CI on GitHub Actions.}
-        \resumeItem{Extracted the shared domain building blocks into a reusable library and published it on NuGet as \href{https://www.nuget.org/packages/Redakas.SharedKernel}{\underline{Redakas.SharedKernel}}, now at version 2.2.0.}
+        \resumeItem{Shared shopping-list app built with Clean Architecture, CQRS, exact money math and optimistic concurrency.}
+        \resumeItem{Five test suites (unit to architecture), CI with CodeQL, 48 ADRs; deployed with Docker Compose behind nginx.}
     \resumeItemListEnd
 
     \resumeProjectHeading
-    {\textbf{\href{https://andremelo.me}{\underline{Portfolio site}}} $|$ \emph{Next.js 16, React 19, Tailwind CSS, Docker, GitHub Actions, nginx}}{}
+    {\textbf{\href{https://www.nuget.org/profiles/redakas}{\underline{Open-source .NET libraries}}} (7 NuGet packages, 2{,}700+ downloads) $|$ \emph{C\#, .NET, EF Core, xUnit, GitHub Actions}}{}
     \resumeItemListStart
-        \resumeItem{Self-hosted: each push builds a Docker image in GitHub Actions, deployed with Docker Compose behind nginx with HTTPS.}
+        \resumeItem{DDD base types, Result types, Money value objects, EF Core interceptors and a graph library (1{,}500+ downloads).}
+        \resumeItem{Released by reusable GitHub Actions workflows; also publish strict ESLint and TypeScript configs to npm.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{\href{https://github.com/andregabrielmelo/dotnet-angular-aspire-template-simple}{\underline{Full-stack .NET + Angular template}}} (open source) $|$ \emph{.NET 10, Angular, Keycloak, PostgreSQL, Redis, .NET Aspire}}{}
+    \resumeItemListStart
+        \resumeItem{Identity auth, permissions, rate limiting, Redis cache and CI; the full version adds a Keycloak BFF and an outbox.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{Computer science projects} $|$ \emph{Python, C, Java}}{}
+    \resumeItemListStart
+        \resumeItem{\href{https://github.com/andregabrielmelo/license-plate-detection-yolo}{\underline{YOLO license-plate detection}}, \href{https://github.com/andregabrielmelo/mini-linux-filesystem}{\underline{mini Linux file system}} in C, \href{https://github.com/andregabrielmelo/round-robin-scheduling-algorithm}{\underline{multi-core Round Robin scheduler}}, lexer and parser.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
