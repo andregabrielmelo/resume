@@ -19,6 +19,7 @@
 \usepackage{fancyhdr}
 \usepackage[brazilian]{babel}
 \usepackage{tabularx}
+\usepackage{accsupp}
 \input{glyphtounicode}
 
 % Custom font
@@ -48,6 +49,7 @@
 \titleformat{\section}{
   \vspace{-6pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule\vspace{-6pt}]
+\titlespacing*{\section}{0pt}{2.6ex plus 0.5ex minus 0.2ex}{1.7ex}
 
 % Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
@@ -74,10 +76,18 @@
 
 %-----------EDUCATION-----------%
 \input{src/pt/education}
-\input{src/pt/courses}
 
 %-----------SKILLS-----------%
 \input{src/pt/skills}
+
+%-----------CERTIFICATIONS AND TRAINING-----------%
+\input{src/pt/courses}
+
+%-----------ACADEMIC COMPETITIONS-----------%
+\input{src/pt/competitions}
+
+%-----------LANGUAGES-----------%
+\input{src/pt/languages}
 
 %-------------------------------------------%
 \end{document}
