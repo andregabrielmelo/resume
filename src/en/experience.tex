@@ -6,28 +6,30 @@
     {Seons Sistemas de Gestão}{Itajaí, SC}
     {Software Developer $|$ Angular, TypeScript, PHP, Yii2, MariaDB}{Jan 2026 -- Present}
     \resumeItemListStart
-        % TODO: add before/after times and which endpoints (e.g. 2 s to 200 ms)
-        \resumeItem{Cut response times of critical APIs by up to 10$\times$ by adding indexes, removing N+1 queries, loading relations selectively and caching Yii2 models and queries.}
-        % TODO: add number of tests or endpoints covered, and test tools
-        \resumeItem{Added integration and E2E tests for the API endpoints, reducing production regressions.}
-        \resumeItem{Shipped features and fixes in PHP and Angular for an ERP's Sales, Finance and Foreign Trade modules.}
+        \resumeItem{Cut API response times by up to 10$\times$, measured with Grafana, with some endpoints going from seconds to milliseconds. Used indexes, N+1 removal, selective loading, and model and query caching.}
+        \resumeItem{Optimized endpoints for orders, invoices, processes, people and NCM codes, in a system where some screens took 30--60 seconds to load.}
+        \resumeItem{Built a webhook for the bank slip (boleto) integration that updates all clients' slips automatically.}
+        \resumeItem{Proposed standards the team adopted: exceptions for API errors, framework-recommended Active Record usage, and query parameters to select fields and relations.}
+        \resumeItem{Simplified existing flows, improved the project's architecture, and advised the team on recurring problems such as out-of-memory errors in reports and slow queries.}
+        \resumeItem{Encouraged the use of debuggers and profiling, and recommended product improvements such as sending richer user data to Zendesk.}
+        \resumeItem{Fixed bugs and delivered improvements in PHP and Angular across the Sales, Finance and Foreign Trade modules of an ERP used by about 120 companies and 300 users.}
     \resumeItemListEnd
 
     \resumeSubheading
     {Skychart Web Softwares}{Itajaí, SC}
     {Developer Intern $|$ C\#, .NET, SQL Server, MailKit, OpenAI API}{Jan 2025 -- Dec 2025}
     \resumeItemListStart
-        % TODO: add quotes per day or hours saved
-        \resumeItem{Built a GPT-4o-mini workflow that turns emailed quote requests into quotations, processing clients in parallel.}
-        % TODO: add how much faster
-        \resumeItem{Sped up a client web portal with C\# multithreading and SQL Server query tuning.}
-        \resumeItem{Built custom contracts, reports and schedules to each client's requirements.}
+        \resumeItem{Built a GPT-4o-mini workflow, released to production, that reads emailed quote requests from inboxes chosen by users and creates quotations in about 1 minute, versus an estimated 10--30 minutes by hand.}
+        \resumeItem{Validated the model's JSON output against system data, including NCM codes, containers, services, contacts, origins, destinations and addresses, and processed clients in parallel.}
+        \resumeItem{Sped up the client web portal with C\# multithreading, code optimizations and SQL Server query tuning.}
+        \resumeItem{Built shared report and contract templates and client-specific schedules for a system with 150+ clients.}
     \resumeItemListEnd
 
     \resumeSubSubheading
     {Support Intern}{Feb 2024 -- Dec 2024}
     \resumeItemListStart
-        \resumeItem{Supported clients, reported bugs to the developers, and documented features later used to onboard new hires.}
+        \resumeItem{Resolved about 10--20 tickets a day and replied to 40--60, from quick questions to in-depth analysis of quotations, processes, invoices and financials.}
+        \resumeItem{Supported clients by chat, phone, meetings and on-site visits, reported bugs to developers, and documented features later used to onboard new hires.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
