@@ -9,6 +9,8 @@ LaTeX source for my resume in two languages. Both share `custom-commands.tex`.
 
 Build locally with `pdflatex resume-en.tex` and `pdflatex resume-pt.tex`. In Overleaf, pick the main document under Menu > Main document.
 
+One-page versions for specific types of jobs (C#/.NET and PHP) are in [`versions/`](versions/README.md).
+
 ## Known issue: contact-line icons and ATS parsers
 
 The phone, email, website, LinkedIn and GitHub icons in the heading come from `fontawesome5`. `\seticon` in `custom-commands.tex` wraps each one in an empty `ActualText`, so most PDF text extractors skip it. Some applicant tracking systems (ATS) ignore `ActualText`, though. They may read the icons as stray symbols, or misparse the contact line, so the phone number or email lands in the wrong field.
