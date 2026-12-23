@@ -1,0 +1,99 @@
+% One-page C#/.NET resume for finance jobs (Portuguese). Build from the repository root, see versions/README.md.
+\documentclass[letterpaper,11pt]{article}
+\newcommand{\resumeLanguage}{brazilian}
+\newcommand{\resumeTitle}{André Melo, Currículo}
+\input{versions/shared/preamble}
+% Slightly tighter than the shared layout, to keep this version on one page
+\geometry{top=0.35in,bottom=0.3in}
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+\renewcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.12in, label={}, itemsep=3pt, parsep=0pt, topsep=0pt]}
+
+\begin{document}
+
+\resumeHeading{Itajaí, SC}{(47) 99164-0204}
+
+\section{Resumo}
+\resumeLinesStart
+  \item Desenvolvedor C\#/.NET com dois anos de experiência (incluindo estágio) em sistemas usados por empresas nos módulos Financeiro, Comercial e Comex. Trabalho com SQL Server e PostgreSQL, testes automatizados e CQRS, reduzi em até 10$\times$ o tempo de resposta de APIs e coloquei em produção um workflow com LLM. Aberto a vagas remotas.
+\resumeLinesEnd
+
+\section{Habilidades Técnicas}
+\resumeLinesStart
+  \item \textbf{Linguagens:} C\#, TypeScript, SQL, JavaScript, PHP, HTML, CSS
+  \item \textbf{Back-end:} .NET (ASP.NET Core, EF Core, FastEndpoints, Dapper), OpenAI API, Yii2
+  \item \textbf{Front-end:} Angular, RxJS, React, Tailwind CSS
+  \item \textbf{Bancos de Dados:} PostgreSQL, SQL Server, MariaDB, Redis
+  \item \textbf{Arquitetura:} Clean Architecture, Domain-Driven Design (DDD), CQRS, APIs REST, padrão outbox, OIDC
+  \item \textbf{Testes:} xUnit; testes de unidade, integração, E2E e arquitetura
+  \item \textbf{DevOps:} Docker, CI/CD com GitHub Actions, .NET Aspire, Grafana, nginx, Linux, Git, AWS
+\resumeLinesEnd
+
+\section{Experiência}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Seons Sistemas de Gestão}{Itajaí, SC}
+    {Desenvolvedor $|$ Angular, TypeScript, PHP, Yii2, MariaDB}{Jan 2026 -- Presente}
+    \resumeItemListStart
+      \resumeItem{Reduzi em até 10$\times$ o tempo de resposta de endpoints lentos do ERP, medido com Grafana, com índices, fim do N+1, carregamento seletivo e cache de models e queries.}
+      \resumeItem{Implementei o webhook da integração de boletos, que atualiza automaticamente os boletos de todos os clientes.}
+      \resumeItem{Propus padrões adotados pelo time para erros da API, uso do Active Record e seleção de campos.}
+      \resumeItem{Corrigi bugs e entreguei melhorias em PHP e Angular nos módulos Comercial, Financeiro e Comex de um ERP usado por cerca de 120 empresas e 300 usuários.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Skychart Web Softwares}{Itajaí, SC}
+    {Estagiário de Desenvolvimento $|$ C\#, .NET, SQL Server, MailKit, OpenAI API}{Jan 2025 -- Dez 2025}
+    \resumeItemListStart
+      \resumeItem{Criei um workflow com GPT-4o-mini, lançado em produção, que lê pedidos de cotação recebidos por e-mail e gera cotações em cerca de 1 minuto, contra 10 a 30 minutos à mão (estimativa).}
+      \resumeItem{Validei o JSON retornado pelo modelo com os dados do sistema, como NCMs, containers, serviços e endereços.}
+      \resumeItem{Acelerei o portal web de clientes com código C\# otimizado e ajuste de queries no SQL Server.}
+    \resumeItemListEnd
+
+  \resumeSubSubheading
+    {Estagiário de Suporte (Customer Success)}{Fev 2024 -- Dez 2024}
+    \resumeItemListStart
+      \resumeItem{Resolvi cerca de 10 a 20 chamados por dia, atendi clientes por chat, telefone e visitas e escrevi docs de onboarding.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{Projetos}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{\href{https://cartly.andremelo.me}{\underline{Cartly}}} (no ar, \href{https://github.com/andregabrielmelo/cartly}{\underline{código}}) $|$ \emph{.NET 11, FastEndpoints, EF Core, PostgreSQL, Angular, Tailwind CSS, .NET Aspire, Docker}}{}
+    \resumeItemListStart
+      \resumeItem{Listas de compras compartilhadas, com Clean Architecture, CQRS, cálculo exato de valores e concorrência otimista.}
+      \resumeItem{Seis suítes de testes, CI com CodeQL, +40 ADRs e deploy com Docker Compose atrás do nginx.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{\href{https://www.nuget.org/profiles/redakas}{\underline{Bibliotecas .NET open source}}} (7 pacotes no NuGet, +2.900 downloads) $|$ \emph{C\#, .NET, EF Core, xUnit, GitHub Actions}}{}
+    \resumeItemListStart
+      \resumeItem{Tipos base de DDD, Result, value objects de dinheiro, interceptors do EF Core e grafos.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{\href{https://github.com/andregabrielmelo/dotnet-angular-aspire-template-simple}{\underline{Template Full-Stack .NET + Angular}}} (open source) $|$ \emph{.NET 11, Angular, PostgreSQL, Redis, .NET Aspire, Docker}}{}
+    \resumeItemListStart
+      \resumeItem{Auth, permissões, rate limiting, cache Redis e CI; a versão completa adiciona Keycloak (BFF) e outbox.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% Same text as the base resume
+\input{src/pt/education}\vspace{-6pt}
+
+\section{Certificações e Cursos}
+\resumeLinesStart
+  \item \textbf{AWS:} \href{https://www.credly.com/badges/e21fe53a-5f3b-4397-a7f9-54e9b9cd3a68/public_url}{\underline{Academy Graduate -- Cloud Foundations}} (2026); \textbf{Red Hat:} \href{https://www.credly.com/badges/8ca68ff2-da66-4dff-bac6-ea525a101348}{\underline{OpenShift Administration I}}, \href{https://www.credly.com/badges/0773f2bd-6785-4827-99f0-ac16706db574}{\underline{Development I}} (2026)
+  \item \textbf{Harvard CS50:} \href{https://certificates.cs50.io/ef77f1b2-c6a6-431d-8008-eef0cd2f61b6.pdf?size=letter}{\underline{CS50x}} (2023), \href{https://certificates.cs50.io/19202233-b0c8-49cb-afe7-6346db63fe3f.pdf?size=letter}{\underline{CS50 SQL}} (2024)
+\resumeLinesEnd
+
+\section{Idiomas}
+\resumeLinesStart
+  \item Português (nativo), Inglês (avançado: fala, leitura e escrita)
+\resumeLinesEnd
+
+\end{document}

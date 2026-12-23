@@ -7,6 +7,12 @@ One-page versions of my resume, each aimed at one type of job. The full two-page
 | C# / .NET | [`resume-dotnet-en.pdf`](dotnet/resume-dotnet-en.pdf)  | [`resume-dotnet-pt.pdf`](dotnet/resume-dotnet-pt.pdf)  |
 | PHP       | [`resume-php-en.pdf`](php/resume-php-en.pdf)           | [`resume-php-pt.pdf`](php/resume-php-pt.pdf)           |
 
+Narrower Portuguese versions:
+
+- [`resume-dotnet-comex-pt.pdf`](dotnet/resume-dotnet-comex-pt.pdf): C#/.NET for foreign trade and logistics
+- [`resume-dotnet-finance-pt.pdf`](dotnet/resume-dotnet-finance-pt.pdf): C#/.NET for finance
+- [`resume-php-react-pt.pdf`](php/resume-php-react-pt.pdf): PHP with React
+
 ## Build
 
 Run from the repository root, because the files share `custom-commands.tex` and `src/`:
