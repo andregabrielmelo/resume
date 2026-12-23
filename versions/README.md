@@ -13,6 +13,10 @@ Narrower Portuguese versions:
 - [`resume-dotnet-finance-pt.pdf`](dotnet/resume-dotnet-finance-pt.pdf): C#/.NET for finance
 - [`resume-php-react-pt.pdf`](php/resume-php-react-pt.pdf): PHP with React
 
+Narrower English version:
+
+- [`resume-dotnet-modernization-en.pdf`](dotnet/resume-dotnet-modernization-en.pdf): maintaining and modernizing .NET and PHP systems
+
 ## Build
 
 Run from the repository root, because the files share `custom-commands.tex` and `src/`:
