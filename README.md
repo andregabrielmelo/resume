@@ -13,7 +13,7 @@ One-page versions for specific types of jobs (C#/.NET and PHP) are in [`versions
 
 ## Job search pipeline
 
-[`.claude/skills/job-search`](.claude/skills/job-search/SKILL.md) is a Claude skill that searches for jobs, tailors a resume per company into `companies/<company>/` and tracks the applications. In a Claude session with this repository, ask for "a job search round". Its profile and job queue are private and stay outside this repository.
+[`.claude/skills/job-search`](.claude/skills/job-search/SKILL.md) is a Claude skill that searches for jobs, tailors a resume per company and tracks the applications. In a Claude session with this repository, ask for "a job search round". Its profile, job queue and company resumes are private and stay outside this repository.
 
 ## Known issue: contact-line icons and ATS parsers
 

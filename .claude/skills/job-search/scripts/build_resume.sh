@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # Build a one-page resume and check it.
-# Usage, from anywhere: build_resume.sh companies/acme/resume-backend-pt.tex [keyword ...]
+# Usage: build_resume.sh ../job-applications/companies/acme/resume-backend-pt.tex [keyword ...]
+# The file can be in another repository. It is built from this one's root, for the shared LaTeX files.
 set -euo pipefail
-cd "$(dirname "${BASH_SOURCE[0]}")/../../../.."
 
-tex=${1:?usage: build_resume.sh FILE.tex [keyword ...]}
+tex=$(realpath -e "${1:?usage: build_resume.sh FILE.tex [keyword ...]}")
 shift
 pdf=${tex%.tex}.pdf
+cd "$(dirname "${BASH_SOURCE[0]}")/../../../.."
 
 if ! command -v pdflatex >/dev/null || ! command -v pdftotext >/dev/null; then
   echo "Missing LaTeX tools. On Ubuntu, as root:" >&2

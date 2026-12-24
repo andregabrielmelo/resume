@@ -15,10 +15,10 @@ This repository is public. The profile, salary, form answers and job queue live 
 | --- | --- |
 | `$JOB_SEARCH_DIR/profile.md` | Interests, base resume, form answers, search queries, limits |
 | `$JOB_SEARCH_DIR/jobs.json` | Every job seen, with its status. Change it only through `jobs.py` |
-| `companies/<company>/` | Tailored resumes, `resume-<role>-<pt or en>.tex` and `.pdf` |
+| `$APPS/companies/<company>/` | Tailored resumes, `resume-<role>-<pt or en>.tex` and `.pdf` |
 | The sheet in the profile | Applications that were really sent |
 
-`JOBS` below means `python3 .claude/skills/job-search/scripts/jobs.py`. Run everything from the repository root.
+`JOBS` below means `python3 .claude/skills/job-search/scripts/jobs.py`. `$APPS` is a clone of the private applications repository named in the profile, next to this one. If the session doesn't have it, attach it or ask for access. Run everything from this repository's root, because the tailored resumes use its shared LaTeX files.
 
 ## 1. Profile
 
@@ -55,17 +55,15 @@ First apply the profile's deal-breakers. Then score: 70% for the required items 
 
 ## 4. Tailor
 
-1. Look in `companies/<company>/`. Reuse a resume that fits the role, improve it if it nearly fits, or add another file for a different role. For a new company, start from the closest base resume named in the profile.
+1. Look in `$APPS/companies/<company>/`. Reuse a resume that fits the role, improve it if it nearly fits, or add another file for a different role. For a new company, start from the closest base resume named in the profile.
 2. Write in the language of the posting. Change the summary, the order of skills, the choice and order of bullets, and the projects, using the posting's own terms where they are true.
 3. **Only state facts that are in the base resumes or the profile.** Don't raise a skill's level, invent numbers or hide that something was a personal project. A missing requirement is a gap to put in the note.
-4. Build and check: `.claude/skills/job-search/scripts/build_resume.sh companies/acme/resume-backend-pt.tex 'C#' 'SQL Server' Docker`. It fails if the PDF isn't one page or its contact details can't be read as text, and lists which of the posting's keywords are missing. Add a missing one only if it is true.
+4. Build and check: `.claude/skills/job-search/scripts/build_resume.sh $APPS/companies/acme/resume-backend-pt.tex 'C#' 'SQL Server' Docker`. It fails if the PDF isn't one page or its contact details can't be read as text, and lists which of the posting's keywords are missing. Add a missing one only if it is true.
 5. Look at the PDF once as an image.
 6. Copy the PDF to `applications/<company>/` in the project files with a clean name, such as `Andre_Melo_Curriculo_Backend.pdf`, and write the form answers in `respostas.md` beside it.
 7. `JOBS set KEY --status ready --resume companies/acme/resume-backend-pt.pdf`
 
-A company folder in a public repository shows recruiters and André's employer where they applied. Push these folders only if the profile's "Publish company folders" says yes. Until then keep the `.tex` and `.pdf` in `applications/<company>/` in the project files.
-
-When publishing, commit the resumes on a working branch, one pull request per round. File names, commits and the pull request must not mention salary, scores or gaps.
+Commit and push the company folders to the applications repository, one commit per round. Never put them in this one: it is public, and would show recruiters and André's employer where they applied. Check that the applications repository is still private before pushing. If it can't be reached, keep the `.tex` beside the PDF in the project files and say so.
 
 ## 5. Apply
 

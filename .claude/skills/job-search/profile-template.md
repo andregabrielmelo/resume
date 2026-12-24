@@ -18,7 +18,7 @@ Private: keep this file outside the repository. Write `ASK` where an answer is m
 | --- | --- | --- |
 | | `versions/...` | |
 
-- **Publish company folders:** (yes or no, the resume repository is public)
+- **Applications repository:** (private, holds `companies/<company>/`)
 
 ## Facts to respect
 
