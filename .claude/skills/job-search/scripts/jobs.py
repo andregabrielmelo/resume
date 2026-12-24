@@ -208,18 +208,15 @@ def row(args):
 
 
 def search_url(args):
-    params = {"keywords": args.keywords, "f_TPR": f"r{args.days * 86400}", "sortBy": "DD"}
-    if args.geo_id:
-        params["geoId"] = args.geo_id
-    elif args.location:
-        params["location"] = args.location
+    params = {"keywords": args.keywords, "f_TPR": f"r{args.days * 86400}", "sortBy": "DD",
+              "geoId": args.geo_id}
     models = [code for code, chosen in (("1", args.onsite), ("2", args.remote), ("3", args.hybrid)) if chosen]
     if models:
         params["f_WT"] = ",".join(models)
     if args.levels:
         params["f_E"] = args.levels
     if args.easy_apply:
-        params["f_EA"] = "true"
+        params["f_AL"] = "true"
     if args.page > 1:
         params["start"] = (args.page - 1) * 25
     print("https://www.linkedin.com/jobs/search/?" + urlencode(params))
@@ -232,8 +229,7 @@ def main():
     command = commands.add_parser("url", help="build a LinkedIn search link")
     command.add_argument("keywords")
     command.add_argument("--days", type=int, default=7)
-    command.add_argument("--location", default="Brasil")
-    command.add_argument("--geo-id", help="copied from a LinkedIn address, replaces --location")
+    command.add_argument("--geo-id", default="106057199", help="place, copied from a LinkedIn address (default: Brazil)")
     command.add_argument("--remote", action="store_true")
     command.add_argument("--hybrid", action="store_true")
     command.add_argument("--onsite", action="store_true")

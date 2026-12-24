@@ -31,7 +31,7 @@ Then sync the queue, because other sessions and André also write to the sheet: 
 Use Claude in Chrome if a browser is connected. Otherwise use the built-in browser of the Claude desktop app. If neither is available, ask André to connect one and work on steps 3 and 4 for jobs already in the queue.
 
 1. Take the next query from the profile and get its address: `JOBS url 'QUERY' --days 7 --remote --easy-apply`.
-2. Open it and check that the filters LinkedIn shows match. The address parameters are undocumented and can change, so set the filters by hand if they don't.
+2. Open it and check that the filters LinkedIn shows match. The address parameters are undocumented and can change, so set the filters by hand if they don't. For a city, choose it on LinkedIn once, copy `geoId` from the address into the profile and pass it with `--geo-id`. LinkedIn ignores a place written as text.
 3. Read the cards on the first two or three pages. For the plausible ones, open the posting and read all of it.
 4. Record them with `JOBS add FILE`, a JSON list of `{"title", "company", "url", "location", "easy_apply"}`. It says which are new, already known, or possible reposts.
 
